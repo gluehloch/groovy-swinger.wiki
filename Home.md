@@ -6,7 +6,7 @@ The current development release is running under 'groovy-swinger-0.4.0'. You fin
 ## Examples
 
 ### Add PropertyChangeSupport to a Groovy bean
-{{{
+```
 class Person
     def name
     def age
@@ -19,11 +19,11 @@ def listener = { event -> println event }
 bean.addPropertyChangeListener(listener as PropertyChangeListener)
 // or
 bean.addPropertyChangeListener({ event -> println event })
-}}}
+```
 
 ### Bind a bean property to a GUI component
 This example uses JGoodies Data Binding.
-{{{
+```
 // Import the classes from the sandbox...
 import de.gluehloch.sandbox.groovy.bean.*
 
@@ -43,12 +43,12 @@ Bindings.bind(ageTextField, age)
 
 person.setProperty("name", "Andre Winkler");
 assertEquals("Andre Winkler", nameTextField.getText());
-}}}
+```
 
 There is a difference, if you call from Java the Groovy property. See at JavaCallGroovyBeanProperty.
 
 ## Groovy´s @Bindable
-{{{
+```
 class Address {
     @Bindable
     def street
@@ -69,7 +69,7 @@ ValueModel model = gpm.getModel("street");
 assertEquals("Mensingstr", model.getValue());
 address.setStreet("Beisenstr");
 assertEquals("Beisenstr", model.getValue());
-}}}
+```
 
 # Learning Groovy
 
